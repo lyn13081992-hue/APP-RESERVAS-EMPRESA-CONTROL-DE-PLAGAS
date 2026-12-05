@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PlagaZero | Gestión Empresarial</title>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#1f4d3a">
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css"></head>
+<body>
+<section id="login" hidden><form id="lf"><img src="icon.svg" width="64" alt=""><h1>PlagaZero</h1>
+<label>Correo<input name="email" type="email" required autocomplete="username"></label>
+<label>Contraseña<input name="pw" type="password" required autocomplete="current-password"></label>
+<button>Iniciar sesión</button><a href="#" id="rec">Recuperar contraseña</a><p id="lerr" role="alert"></p></form></section>
+<div id="app" hidden>
+<header><b>PlagaZero</b><span id="who"></span><button class="sec" id="pw">Cambiar contraseña</button><button class="sec" id="out">Cerrar sesión</button></header>
+<nav id="nav"></nav><main id="view"></main></div>
+<dialog id="modal"></dialog><div id="toast" hidden role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
